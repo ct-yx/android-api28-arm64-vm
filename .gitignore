@@ -1,0 +1,17 @@
+sdk/
+avd/
+downloads/
+runtime/
+*.img
+*.qcow2
+*.lock
+*.zip
+*.mp4
+*.mov
+*.png
+*.apk
+*.aab
+*.keystore
+*.jks
+.adbkey*
+adbkey*
